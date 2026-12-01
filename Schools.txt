@@ -1,0 +1,8 @@
+/nyu-itp
+/nyu-tandon
+/umichigan-pat
+/gatech-dm
+/ucsb-mat
+/asu-cs
+/ucsc-cm
+/ucsc-hci

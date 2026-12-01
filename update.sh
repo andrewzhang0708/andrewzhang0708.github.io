@@ -47,6 +47,9 @@ if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   exit 1
 fi
 
+node scripts/build-schools.cjs
+node --test scripts/build-schools.test.cjs
+
 git add -A
 
 if git diff --cached --quiet; then
