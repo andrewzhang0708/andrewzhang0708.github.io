@@ -6,3 +6,8 @@
 /asu-cs
 /ucsc-cm
 /ucsc-hci
+/stanford
+
+
+# links
+# https://andrewzhang0708.github.io/nyu-itp/
